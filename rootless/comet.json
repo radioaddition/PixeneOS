@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/radioaddition/PixeneOS/releases/download/2026120600/comet-2026120600-rootless-7a02e7d.zip",
-    "location_csig": "https://github.com/radioaddition/PixeneOS/releases/download/2026120600/comet-2026120600-rootless-7a02e7d.zip.csig"
+    "location_ota": "https://github.com/radioaddition/PixeneOS/releases/download/2026121000/comet-2026121000-rootless-970330a.zip",
+    "location_csig": "https://github.com/radioaddition/PixeneOS/releases/download/2026121000/comet-2026121000-rootless-970330a.zip.csig"
   }
 }
